@@ -133,7 +133,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 <main>
 
-    <h1>Calculadora PHP</h1>
+    <h1>OPERACION</h1>
 
     <form method="post">
 
